@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bolo de Cenoura Fofinho com Cobertura de Chocolate | Receitas Caseiras</title>
+  <meta name="description" content="Receita passo-a-passo de bolo de cenoura fofinho com cobertura de chocolate. Ingredientes, modo de preparo, dicas e galeria de imagens." />
+  <meta name="author" content="Receitas Caseiras" />
+  <style>
+    /* Reset e base */
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{font-family:Inter, "Segoe UI", Roboto, Arial, sans-serif; margin:0; background:#fbfbfb; color:#222; -webkit-font-smoothing:antialiased;}
+    a{color:#ff6a00;text-decoration:none}
+    a:hover{text-decoration:underline}
+    .container{max-width:1100px;margin:0 auto;padding:0 16px}
+    /* Header */
+    .site-header{background:linear-gradient(90deg,#ff8c42,#ff6a00);color:#fff;padding:12px 16px;position:sticky;top:0;z-index:60;box-shadow:0 2px 8px rgba(0,0,0,0.08)}
+    .header-row{display:flex;align-items:center;gap:12px;height:56px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .brand svg{width:44px;height:44px;flex:0 0 44px}
+    .brand h1{font-size:1rem;margin:0;font-weight:700}
+    .small{font-size:0.85rem;color:rgba(255,255,255,0.95);margin-top:2px}
+    nav.main-nav{margin-left:auto;display:flex;align-items:center;gap:12px}
+    nav.main-nav a{color:white;font-weight:600;font-size:0.95rem}
+    .menu-toggle{display:none;background:transparent;border:0;color:white;font-size:1.3rem;margin-left:auto;cursor:pointer}
+    /* Hero */
+    .hero{background:white;border-radius:12px;padding:16px;box-shadow:0 6px 18px rgba(12,12,12,0.06);margin-top:14px;display:flex;gap:16px;align-items:flex-start;flex-wrap:wrap}
+    .hero .left{flex:1 1 380px;min-width:220px}
+    .hero .right{flex:0 1 300px;min-width:200px;text-align:center}
+    .hero h2{color:#ff6a00;margin:0 0 8px 0;font-size:1.25rem}
+    .meta{font-size:0.9rem;color:#666}
+    /* Gallery */
+    .gallery{display:grid;grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));gap:8px;margin-top:12px}
+    .gallery img{width:100%;height:110px;object-fit:cover;border-radius:8px;cursor:pointer;transition:transform .18s;display:block}
+    .gallery img:hover{transform:scale(1.03)}
+    /* Layout */
+    .main-content{display:grid;grid-template-columns:1fr 320px;gap:20px;margin-top:16px}
+    article.recipe{background:white;padding:16px;border-radius:12px;box-shadow:0 6px 18px rgba(12,12,12,0.05)}
+    aside.sidebar{background:white;padding:16px;border-radius:12px;box-shadow:0 6px 18px rgba(12,12,12,0.05);height:fit-content}
+    h3.section-title{color:#ff6a00;margin-top:0}
+    .ingredients-list,.steps{padding-left:1.05rem}
+    .print-btn,.share-btn{display:inline-block;padding:8px 12px;border-radius:8px;background:#ff6a00;color:#fff;font-weight:600;border:none;cursor:pointer;margin-right:8px}
+    .rating{display:flex;align-items:center;gap:8px;margin:8px 0}
+    /* Footer */
+    footer.site-footer{margin-top:20px;padding:18px 0;background:#111;color:#ddd}
+    .footer-grid{display:flex;gap:24px;flex-wrap:wrap}
+    .footer-grid div{min-width:160px}
+    /* Cookie */
+    #cookie-consent{position:fixed;right:12px;bottom:12px;background:#fff;padding:12px;border-radius:10px;box-shadow:0 8px 30px rgba(0,0,0,0.12);max-width:340px;z-index:60}
+    #cookie-consent p{margin:0 0 8px 0;font-size:0.95rem}
+    /* Lightbox modal */
+    .modal{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:rgba(0,0,0,0.75);z-index:120;padding:12px}
+    .modal img{max-width:94%;max-height:86%;border-radius:10px;box-shadow:0 12px 40px rgba(0,0,0,0.5)}
+    /* Policy modal (scroll inside) */
+    .policy-modal .panel{background:#fff;border-radius:10px;max-width:900px;width:100%;max-height:86vh;overflow:auto;padding:20px;box-shadow:0 20px 50px rgba(0,0,0,0.3)}
+    .policy-modal h2{margin-top:0;color:#ff6a00}
+    .close-btn{background:#ff6a00;color:#fff;border:0;padding:8px 12px;border-radius:8px;cursor:pointer}
+    /* Mobile */
+    @media (max-width:980px){.main-content{grid-template-columns:1fr}.hero{padding:14px}.menu-toggle{display:block}nav.main-nav{display:none}.brand h1{font-size:0.95rem}.gallery img{height:120px}}
+    @media (max-width:480px){.hero .right{display:none}.gallery img{height:100px}.header-row{height:52px}.brand svg{width:40px;height:40px}}
+    .sr-only{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden}
+    /* image error fallback small style */
+    .img-fallback{display:flex;align-items:center;justify-content:center;background:#f4f4f4;color:#bbb;border-radius:8px;height:110px}
+    .tiny{font-size:0.9rem;padding:8px 10px;border-radius:8px;border:1px solid #eee;background:#fff;cursor:pointer}
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header" role="banner">
+    <div class="container">
+      <div class="header-row">
+        <div class="brand" aria-label="Marca Receitas Caseiras">
+          <!-- Inline SVG logo -->
+          <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Logo fatia de bolo">
+            <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#ff8c42"/><stop offset="1" stop-color="#ff6a00"/></linearGradient></defs>
+            <rect x="4" y="18" width="56" height="34" rx="6" fill="#fff" stroke="url(#g)" stroke-width="3"/>
+            <path d="M8 22c8-6 20-6 28 0s20 6 28 0" fill="none" stroke="url(#g)" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="20" cy="14" r="3.4" fill="#fff" stroke="url(#g)" stroke-width="2"/>
+          </svg>
+          <div>
+            <h1>Receitas Caseiras</h1>
+            <div class="small">Receitas honestas e testadas</div>
+          </div>
+        </div>
+
+        <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" id="menuToggle">☰</button>
+
+        <nav class="main-nav" id="main-nav" aria-label="Menu principal">
+          <a href="#receita">Receita</a>
+          <a href="#ingredientes">Ingredientes</a>
+          <a href="#modo-preparo">Modo de Preparo</a>
+          <a href="#dicas">Dicas</a>
+          <a href="#contato">Contato</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" id="main">
+    <!-- Hero -->
+    <section class="hero" role="region" aria-labelledby="tituloReceita">
+      <div class="left">
+        <h2 id="tituloReceita">Bolo de Cenoura Fofinho com Cobertura de Chocolate</h2>
+        <div class="meta">Tempo total: <strong>1h</strong> • Rendimento: <strong>10 porções</strong> • Dificuldade: <strong>Fácil</strong></div>
+
+        <div class="gallery" aria-label="Galeria de imagens do bolo">
+          <!-- Suas 3 imagens Imgur, mantendo a proporção/resolução usadas anteriormente -->
+          <img src="https://i.imgur.com/P5YS1Av.jpeg" alt="Bolo de cenoura inteiro com cobertura" data-full="https://i.imgur.com/P5YS1Av.jpeg" loading="lazy">
+          <img src="https://i.imgur.com/W0eh0L0.jpeg" alt="Fatia de bolo de cenoura servida" data-full="https://i.imgur.com/W0eh0L0.jpeg" loading="lazy">
+          <img src="https://i.imgur.com/OqH4mjj.jpeg" alt="Detalhe da textura do bolo de cenoura" data-full="https://i.imgur.com/OqH4mjj.jpeg" loading="lazy">
+        </div>
+
+        <div style="margin-top:12px;">
+          <button class="print-btn" onclick="window.print()" aria-label="Imprimir receita">Imprimir Receita</button>
+          <button class="share-btn" onclick="shareRecipe()" aria-label="Compartilhar">Compartilhar</button>
+          <span class="small" style="margin-left:8px;background:#e8f7e8;color:#177a17;padding:6px 10px;border-radius:999px;font-weight:700">4.7 ★</span>
+        </div>
+
+        <div class="small" style="margin-top:12px;background:#fffbe6;padding:10px;border-radius:8px">
+          <strong>Nota:</strong> Verifique alergênicos nos ingredientes. Este conteúdo pode conter links afiliados — veja nossa divulgação no rodapé.
+        </div>
+      </div>
+
+      <div class="right" aria-hidden="false">
+        <!-- destaque usa primeira imagem -->
+        <img src="https://i.imgur.com/P5YS1Av.jpeg" alt="Bolo de cenoura - destaque" loading="lazy" style="width:100%;border-radius:10px;box-shadow:0 8px 30px rgba(0,0,0,0.12)">
+        <div style="margin-top:8px;font-size:0.95rem;color:#444">Avaliações dos leitores</div>
+        <div class="rating" aria-label="Avaliação por estrelas">
+          <div class="small" aria-hidden="true">★ ★ ★ ★ ☆</div>
+          <div class="small">4.7 (183 avaliações)</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main content + sidebar -->
+    <div class="main-content">
+      <article class="recipe" id="receita" role="article" aria-labelledby="tituloReceita">
+        <h3 class="section-title">Ingredientes</h3>
+        <div id="ingredientes">
+          <h4>Massa</h4>
+          <ul class="ingredients-list" aria-label="Lista de ingredientes da massa">
+            <li>3 cenouras médias (aprox. 250g)</li>
+            <li>3 ovos</li>
+            <li>1 xícara de óleo</li>
+            <li>2 xícaras de açúcar</li>
+            <li>2 1/2 xícaras de farinha de trigo (peneirada)</li>
+            <li>1 colher (sopa) de fermento em pó</li>
+            <li>1 pitada de sal</li>
+          </ul>
+
+          <h4>Cobertura</h4>
+          <ul class="ingredients-list">
+            <li>4 colheres (sopa) de achocolatado em pó (ou cacau em pó)</li>
+            <li>2 colheres (sopa) de manteiga</li>
+            <li>1/2 xícara de leite</li>
+            <li>1 xícara de açúcar</li>
+          </ul>
+        </div>
+
+        <h3 class="section-title" id="modo-preparo">Modo de Preparo</h3>
+        <div>
+          <h4>Massa</h4>
+          <ol class="steps" aria-label="Passos para preparar a massa">
+            <li>Preaqueça o forno a 180°C. Unte uma forma média com manteiga e farinha.</li>
+            <li>Descasque e corte as cenouras em rodelas. No liquidificador, bata cenouras, ovos, óleo e açúcar até formar um creme.</li>
+            <li>Em uma tigela, peneire a farinha e misture com o creme do liquidificador.</li>
+            <li>Acrescente o fermento e o sal, mexendo delicadamente com espátula.</li>
+            <li>Despeje a massa na forma e leve ao forno por 40–50 minutos ou até o palito sair limpo.</li>
+            <li>Retire do forno e deixe esfriar antes de desenformar.</li>
+          </ol>
+
+          <h4>Cobertura</h4>
+          <ol class="steps">
+            <li>Em panela pequena, misture achocolatado, manteiga, leite e açúcar.</li>
+            <li>Cozinhe em fogo médio, mexendo sempre, até obter calda levemente espessa.</li>
+            <li>Despeje a cobertura sobre o bolo quente para melhor aderência.</li>
+          </ol>
+        </div>
+
+        <h3 class="section-title" id="dicas">Dicas Extras</h3>
+        <ul>
+          <li>Para bolo mais aerado, bata ovos e açúcar separadamente antes de misturar ao creme.</li>
+          <li>Substitua parte da farinha por integral para textura diferente.</li>
+          <li>Conserve em recipiente fechado por 2 dias; pode ser congelado por até 30 dias.</li>
+        </ul>
+
+        <section style="margin-top:14px;">
+          <h4>Informações nutricionais (estimativa)</h4>
+          <p class="small">Por porção: ~320 kcal (valor aproximado).</p>
+        </section>
+
+        <section style="margin-top:14px;">
+          <h4 id="afiliados">Divulgação / Afiliados</h4>
+          <p class="small">Alguns links neste site podem ser de afiliados — sem custo adicional. Isso ajuda a manter o site.</p>
+        </section>
+
+        <section style="margin-top:14px;">
+          <h4>Contato e Suporte</h4>
+          <p>Para dúvidas, correções ou parcerias: <a href="#contato">entre em contato</a> (exemplo: contato@receitascaseiras.ex).</p>
+        </section>
+      </article>
+
+      <aside class="sidebar" role="complementary" aria-labelledby="sidebarTitle">
+        <h4 id="sidebarTitle">Resumo Rápido</h4>
+        <p><strong>Tempo:</strong> 1h • <strong>Rendimento:</strong> 10 porções</p>
+
+        <div style="margin-top:12px;">
+          <h4>Ingredientes Rápidos</h4>
+          <p class="small">3 cenouras, 3 ovos, óleo, açúcar, farinha, fermento.</p>
+        </div>
+
+        <div style="margin-top:12px;">
+          <h4>Avalie</h4>
+          <div id="rate" aria-label="Avaliar receita">
+            <label class="small">Clique nas estrelas:</label>
+            <div style="margin-top:6px;">
+              <button class="tiny" onclick="submitRating(5)" aria-label="5 estrelas">★ 5</button>
+              <button class="tiny" onclick="submitRating(4)" aria-label="4 estrelas">★ 4</button>
+              <button class="tiny" onclick="submitRating(3)" aria-label="3 estrelas">★ 3</button>
+              <button class="tiny" onclick="submitRating(2)" aria-label="2 estrelas">★ 2</button>
+              <button class="tiny" onclick="submitRating(1)" aria-label="1 estrela">★ 1</button>
+            </div>
+            <div id="rate-feedback" class="small" style="margin-top:8px"></div>
+          </div>
+        </div>
+
+        <div style="margin-top:12px;">
+          <h4>Assine nossa newsletter</h4>
+          <form onsubmit="event.preventDefault(); alert('Obrigado por assinar!');">
+            <input type="email" placeholder="seu@email.com" required style="width:100%;padding:8px;border-radius:8px;border:1px solid #ddd">
+            <button type="submit" style="margin-top:8px;width:100%;padding:10px;background:#ff6a00;color:#fff;border-radius:8px;border:none">Assinar</button>
+          </form>
+        </div>
+      </aside>
+    </div>
+
+    <!-- Footer / Policies -->
+    <footer class="site-footer" role="contentinfo">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <strong>Receitas Caseiras</strong>
+            <p class="small">Receitas práticas e testadas por cozinheiros caseiros.</p>
+            <p class="small">E-mail: contato@receitascaseiras.ex (exemplo)</p>
+          </div>
+
+          <div>
+            <strong>Links</strong>
+            <ul class="small" style="list-style:none;padding-left:0">
+              <li><a href="#receita">Receita</a></li>
+              <li><a href="#ingredientes">Ingredientes</a></li>
+              <li><a href="#modo-preparo">Modo de Preparo</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <strong>Políticas</strong>
+            <ul class="small" style="list-style:none;padding-left:0">
+              <li><a href="#" id="openPrivacy">Política de Privacidade</a></li>
+              <li><a href="#" id="openTerms">Termos de Uso</a></li>
+              <li><a href="#" id="openCookies">Política de Cookies</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <strong>Legal</strong>
+            <p class="small">© 2025 Receitas Caseiras. Todos os direitos reservados.</p>
+            <p class="small">CNPJ / ID: 00.000.000/0000-00 (exemplo)</p>
+          </div>
+        </div>
+
+        <div style="margin-top:12px;border-top:1px solid rgba(255,255,255,0.03);padding-top:12px">
+          <p class="small">Este site apresenta receitas e informações para uso culinário. As informações de ingredientes e valores nutricionais são estimativas. Para políticas completas, clique nos links acima.</p>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Cookie consent (kept but not blocking) -->
+  <div id="cookie-consent" role="dialog" aria-live="polite" aria-label="Aviso de cookies">
+    <p style="margin-bottom:8px">Usamos cookies para melhorar sua experiência. Ao continuar, você concorda com nossa <a href="#" id="openCookiesInline">Política de Privacidade</a>.</p>
+    <div style="display:flex;gap:8px;justify-content:flex-end">
+      <button onclick="acceptCookies()" style="background:#ff6a00;color:#fff;border:none;border-radius:8px;padding:8px 10px">Aceitar</button>
+      <button onclick="declineCookies()" style="background:#f3f3f3;border:1px solid #ddd;border-radius:8px;padding:8px 10px">Recusar</button>
+    </div>
+  </div>
+
+  <!-- Lightbox modal for images -->
+  <div id="lightbox" class="modal" role="dialog" aria-modal="true" aria-hidden="true" onclick="closeLightbox(event)">
+    <img id="lightbox-img" src="" alt="Imagem ampliada">
+  </div>
+
+  <!-- Policy modals (hidden) -->
+  <div id="privacyModal" class="modal policy-modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="privacyTitle" onclick="closePolicy(event)">
+    <div class="panel" role="document">
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <h2 id="privacyTitle">Política de Privacidade</h2>
+        <button class="close-btn" onclick="closePolicyById('privacyModal')">Fechar</button>
+      </div>
+      <p class="small">Última atualização: 13 de setembro de 2025</p>
+
+      <h3>1. Introdução</h3>
+      <p>Esta Política de Privacidade explica como o site <strong>Receitas Caseiras</strong> coleta, usa, compartilha e protege os dados pessoais dos visitantes. Ao utilizar o site, você concorda com as práticas descritas.</p>
+
+      <h3>2. Dados que coletamos</h3>
+      <ul>
+        <li><strong>Dados fornecidos voluntariamente:</strong> e-mail para newsletter, mensagens de contato, avaliações e comentários.</li>
+        <li><strong>Dados técnicos:</strong> endereço IP, tipo de navegador, páginas visitadas (logs de servidor), para análises e segurança.</li>
+        <li><strong>Cookies e tecnologias similares:</strong> para personalização, medir tráfego e consentimento.</li>
+      </ul>
+
+      <h3>3. Finalidades do tratamento</h3>
+      <p>Usamos os dados para: enviar newsletter quando autorizado, responder contatos, melhorar a experiência do usuário, detecção de fraudes e para cumprir obrigações legais.</p>
+
+      <h3>4. Compartilhamento de dados</h3>
+      <p>Não vendemos seus dados. Podemos compartilhar dados com provedores de serviços (plataformas de e-mail, hospedagem) que tratam dados em nosso nome sob contrato.</p>
+
+      <h3>5. Direitos dos titulares</h3>
+      <p>Você pode solicitar acesso, retificação, exclusão ou portabilidade dos seus dados, além de revogar consentimentos. Para exercer direitos, entre em contato pelo e-mail <a href="mailto:contato@receitascaseiras.ex">contato@receitascaseiras.ex</a>.</p>
+
+      <h3>6. Segurança</h3>
+      <p>Implementamos medidas técnicas e organizacionais razoáveis para proteger os dados, mas nenhum sistema é 100% seguro. Em caso de incidente relevante, notificaremos quando exigido por lei.</p>
+
+      <h3>7. Alterações nesta política</h3>
+      <p>Podemos atualizar esta política. Mudanças significativas serão informadas na página e a data de atualização será alterada.</p>
+
+      <p style="margin-top:12px" class="small">Para dúvidas, entre em contato: <a href="mailto:contato@receitascaseiras.ex">contato@receitascaseiras.ex</a>.</p>
+    </div>
+  </div>
+
+  <div id="termsModal" class="modal policy-modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="termsTitle" onclick="closePolicy(event)">
+    <div class="panel" role="document">
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <h2 id="termsTitle">Termos de Uso</h2>
+        <button class="close-btn" onclick="closePolicyById('termsModal')">Fechar</button>
+      </div>
+      <p class="small">Última atualização: 13 de setembro de 2025</p>
+
+      <h3>1. Aceitação</h3>
+      <p>Ao acessar e utilizar o site Receitas Caseiras, você concorda com estes Termos de Uso. Se não concordar, não utilize o site.</p>
+
+      <h3>2. Conteúdo</h3>
+      <p>O conteúdo publicado (receitas, textos e imagens) tem finalidade informativa e de entretenimento. Esforçamo-nos para manter a acurácia, porém não garantimos resultados culinários individuais.</p>
+
+      <h3>3. Propriedade intelectual</h3>
+      <p>O conteúdo original do site é protegido por direitos autorais. Você pode compartilhar publicamente links e trechos curtos, citando a fonte. Reprodução integral sem autorização é proibida.</p>
+
+      <h3>4. Responsabilidades</h3>
+      <p>O site não se responsabiliza por reações alérgicas, falhas no preparo ou danos decorrentes do uso das receitas. Consulte informações de alergênicos e use com cautela.</p>
+
+      <h3>5. Links externos</h3>
+      <p>O site pode conter links para terceiros. Não nos responsabilizamos por conteúdo, privacidade ou práticas desses sites.</p>
+
+      <h3>6. Modificações</h3>
+      <p>Podemos modificar os termos a qualquer momento; atualizações serão publicadas com a data de revisão.</p>
+
+      <p style="margin-top:12px" class="small">Contato: <a href="mailto:contato@receitascaseiras.ex">contato@receitascaseiras.ex</a>.</p>
+    </div>
+  </div>
+
+  <div id="cookiesModal" class="modal policy-modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="cookiesTitle" onclick="closePolicy(event)">
+    <div class="panel" role="document">
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <h2 id="cookiesTitle">Política de Cookies</h2>
+        <button class="close-btn" onclick="closePolicyById('cookiesModal')">Fechar</button>
+      </div>
+      <p class="small">Última atualização: 13 de setembro de 2025</p>
+
+      <h3>O que são cookies?</h3>
+      <p>Cookies são pequenos arquivos gravados no seu dispositivo para lembrar preferências, acelerar carregamento e fornecer estatísticas (ex.: Google Analytics).</p>
+
+      <h3>Tipos que usamos</h3>
+      <ul>
+        <li><strong>Essenciais:</strong> necessários para funcionamento básico do site.</li>
+        <li><strong>Desempenho/analíticos:</strong> ajudam a entender como o site é usado.</li>
+        <li><strong>Funcionais:</strong> lembram preferências do usuário (ex.: idioma).</li>
+        <li><strong>Publicidade/terceiros:</strong> usados para anúncios e recomendações (quando aplicável).</li>
+      </ul>
+
+      <h3>Consentimento</h3>
+      <p>Ao aceitar cookies, você autoriza o uso descrito. Você pode recusar via opção no aviso, porém algumas funcionalidades podem ser reduzidas.</p>
+
+      <h3>Como gerenciar</h3>
+      <p>Você pode apagar cookies e ajustar preferências no navegador. Para dúvidas, contate: <a href="mailto:contato@receitascaseiras.ex">contato@receitascaseiras.ex</a>.</p>
+    </div>
+  </div>
+
+  <script>
+    /* Mobile menu toggle */
+    const menuToggle = document.getElementById('menuToggle');
+    const mainNav = document.getElementById('main-nav');
+    menuToggle?.addEventListener('click', () => {
+      const expanded = menuToggle.getAttribute('aria-expanded') === 'true';
+      menuToggle.setAttribute('aria-expanded', String(!expanded));
+      if(mainNav.style.display === 'flex'){ mainNav.style.display = 'none'; }
+      else { mainNav.style.display = 'flex'; mainNav.style.flexDirection = 'column'; mainNav.style.background = 'rgba(255,255,255,0.06)'; mainNav.style.position = 'absolute'; mainNav.style.right='16px'; mainNav.style.top='64px'; mainNav.style.padding='8px'; mainNav.style.borderRadius='8px'; }
+    });
+
+    /* Gallery lightbox */
+    document.querySelectorAll('.gallery img').forEach(img => {
+      img.addEventListener('click', () => {
+        const full = img.getAttribute('data-full') || img.src;
+        const lb = document.getElementById('lightbox');
+        const lbimg = document.getElementById('lightbox-img');
+        lbimg.src = full;
+        lb.style.display = 'flex';
+        lb.setAttribute('aria-hidden','false');
+        document.body.style.overflow = 'hidden';
+      });
+      img.addEventListener('error', () => {
+        // fallback: replace with neutral SVG box
+        img.style.display = 'none';
+        const fallback = document.createElement('div');
+        fallback.className = 'img-fallback';
+        fallback.innerText = 'Imagem indisponível';
+        img.parentNode.insertBefore(fallback, img);
+      });
+    });
+    function closeLightbox(e){
+      const lb = document.getElementById('lightbox');
+      const target = e.target || window.event.target;
+      if(target.id === 'lightbox' || target.id === 'lightbox-img'){
+        lb.style.display = 'none';
+        lb.setAttribute('aria-hidden','true');
+        document.body.style.overflow = '';
+        document.getElementById('lightbox-img').src = '';
+      } else if (target.id === 'lightbox') {
+        lb.style.display = 'none';
+      } else {
+        if(target.id === '') {
+          lb.style.display = 'none';
+        }
+      }
+    }
+    document.addEventListener('keydown', (e) => {
+      if(e.key === 'Escape'){
+        const lb = document.getElementById('lightbox');
+        if(lb.style.display === 'flex'){ lb.style.display = 'none'; lb.setAttribute('aria-hidden','true'); document.body.style.overflow = ''; document.getElementById('lightbox-img').src=''; }
+        closePolicyByEscape();
+      }
+    });
+
+    /* Cookie consent */
+    function acceptCookies(){ localStorage.setItem('cookiesAccepted','yes'); document.getElementById('cookie-consent').style.display='none'; }
+    function declineCookies(){ localStorage.setItem('cookiesAccepted','no'); document.getElementById('cookie-consent').style.display='none'; }
+    (function(){ if(localStorage.getItem('cookiesAccepted')) document.getElementById('cookie-consent').style.display='none'; })();
+
+    /* Share fallback */
+    function shareRecipe(){
+      if(navigator.share){
+        navigator.share({title: document.title, text: 'Olha essa receita de bolo de cenoura!', url: location.href}).catch(()=>{});
+      } else {
+        prompt('Compartilhe este link:', location.href);
+      }
+    }
+
+    /* Rating demo */
+    function submitRating(stars){
+      document.getElementById('rate-feedback').textContent = 'Obrigado! Você avaliou: ' + stars + ' estrela(s).';
+      // se quiser, aqui faria fetch() para salvar no backend
+    }
+
+    /* Policy modals open/close */
+    const openPrivacy = document.getElementById('openPrivacy');
+    const openTerms = document.getElementById('openTerms');
+    const openCookies = document.getElementById('openCookies');
+    const openCookiesInline = document.getElementById('openCookiesInline');
+
+    openPrivacy?.addEventListener('click', (e) => { e.preventDefault(); openPolicy('privacyModal'); });
+    openTerms?.addEventListener('click', (e) => { e.preventDefault(); openPolicy('termsModal'); });
+    openCookies?.addEventListener('click', (e) => { e.preventDefault(); openPolicy('cookiesModal'); });
+    openCookiesInline?.addEventListener('click', (e) => { e.preventDefault(); openPolicy('privacyModal'); });
+
+    function openPolicy(id){
+      const modal = document.getElementById(id);
+      if(!modal) return;
+      modal.style.display = 'flex';
+      modal.setAttribute('aria-hidden','false');
+      const btn = modal.querySelector('.close-btn');
+      if(btn) btn.focus();
+      document.body.style.overflow = 'hidden';
+    }
+    function closePolicyById(id){
+      const modal = document.getElementById(id);
+      if(!modal) return;
+      modal.style.display = 'none';
+      modal.setAttribute('aria-hidden','true');
+      document.body.style.overflow = '';
+    }
+    function closePolicy(e){
+      const target = e.target || window.event.target;
+      if(target.classList && target.classList.contains('modal')){
+        target.style.display = 'none';
+        target.setAttribute('aria-hidden','true');
+        document.body.style.overflow = '';
+      }
+    }
+    function closePolicyByEscape(){
+      ['privacyModal','termsModal','cookiesModal'].forEach(id=>{
+        const m = document.getElementById(id);
+        if(m && m.style.display==='flex'){ m.style.display='none'; m.setAttribute('aria-hidden','true'); document.body.style.overflow=''; }
+      });
+    }
+
+    /* Image load reliability: add error fallback for all imgs */
+    document.querySelectorAll('img').forEach(img=>{
+      img.addEventListener('error', ()=>{
+        img.style.display='none';
+        const fallback = document.createElement('div');
+        fallback.className = 'img-fallback';
+        fallback.innerText = 'Imagem indisponível';
+        img.parentNode.insertBefore(fallback, img);
+      });
+    });
+  </script>
+</body>
+</html>
